@@ -1,0 +1,4 @@
+# Deployer wordpress avec sa DB
+# Definir les services
+
+services:

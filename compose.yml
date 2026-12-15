@@ -1,0 +1,57 @@
+# Deployer wordpress avec sa DB
+# Definir les services
+
+services:
+  app:
+    image: wordpress
+    depends_on:
+      - db
+  db:
+    image: mysql
+    restart: "on-failure:5"
+    environment:
+      MYSQL_USER: ifnti
+      MYSQL_PASSWORD: ifnti
+      MYSQL_DATABASE: db_wordpress
+      #MYSQL_RANDOM_ROOT_PASSWORD: '1'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
